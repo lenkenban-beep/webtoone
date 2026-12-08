@@ -1,0 +1,12 @@
+# 部署说明 — GitHub Pages（站点 01：正版韩漫与成人漫画平台对比指南）
+
+- 文件夹：`github-01-webtoon-manga-platforms`
+- 题材关联：对应成人百科 `/manhua/` 栏目核心词（成人漫画、韩漫、条漫、Bomtoon、TOPTOON、Toomics、BOOK☆WALKER、虎之穴）
+- 锚文本：已包含指向 `https://chengrenbaike.com/` 的「成人百科」自然锚文本
+
+## GitHub Pages 上传步骤
+1. 在 GitHub 新建一个公开仓库（Public Repository），如 `webtoon-manga-platforms`。
+2. 将本文件夹内的 `index.html`、`robots.txt`、`sitemap.xml` 上传到仓库根目录（branch: `main`）。
+3. 进入仓库 **Settings → Pages → Build and deployment**，Source 选择 **Deploy from a branch**，分支选 `main` / `/ (root)`，点击 Save。
+4. 等待约 1 分钟即可通过 `https://<你的用户名>.github.io/<仓库名>/` 访问。
+5. 上线后可将 `sitemap.xml` 里的 `./` 替换为你的实际 GitHub Pages 完整网址。
